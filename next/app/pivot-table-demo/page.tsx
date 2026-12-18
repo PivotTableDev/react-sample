@@ -16,27 +16,30 @@ export default function PivotTableDemo() {
         // Uncomment the line below to connect to your local PivotTableDev server
         // url: "ws://localhost:9501",
         // Step 4.b. Specify the name of your data source
-        name: "ProductSales",
+        name: "StateNames",
       },
     },
     slice: {
       rows: [
         {
-          fieldName: "Category",
+          fieldName: "Year",
         },
         {
-          fieldName: "Color",
+          fieldName: "Gender",
+        },
+        {
+          fieldName: "Name",
         },
       ],
       values: [
         {
-          fieldName: "Price",
+          fieldName: "Count",
           aggregation: "sum",
         },
       ],
       columns: [
         {
-          fieldName: "Country",
+          fieldName: "State",
         },
       ],
     },
@@ -48,7 +51,7 @@ export default function PivotTableDemo() {
         <h1 className="page-title">PivotTableDev</h1>
         <p>
           The pivot table below is connected to our demo server and
-          displays the ProductSales dataset with 999 records of product sales across 6&nbsp;countries.
+          displays the 150MB dataset with 5.6M records of US kids&apos; naming trends&nbsp;(1910-2014).
         </p>
         <p>Check out how to add PivotTableDev to your project:</p>
       </div>
