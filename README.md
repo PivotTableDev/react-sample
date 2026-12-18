@@ -57,7 +57,7 @@ To see the result, open the project in your browser.
 
 ## What is inside the projects
 
-The React sample projects contain a basic example of PivotTableDev usage: a pivot table connected to the PivotTableDev demo server, which hosts a 150MB dataset with 5.6M records of US kids' naming trends (1910-2014).
+The React sample projects contain a basic example of PivotTableDev usage: a pivot table that is connected to the PivotTableDev demo server and displays the ProductSales dataset with 999 records of product sales across 6 countries.
 
 ## Related PivotTableDev docs
 

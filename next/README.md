@@ -43,7 +43,7 @@ To see the result, open [http://localhost:3000](http://localhost:3000) in your b
 
 ## What is inside the project
 
-The Next.js sample project contains a basic example of PivotTableDev usage: a pivot table connected to the PivotTableDev demo server, which hosts a 150MB dataset with 5.6M records of US kids' naming trends (1910-2014).
+The Next.js sample project contains a basic example of PivotTableDev usage: a pivot table that is connected to the PivotTableDev demo server and displays the ProductSales dataset with 999 records of product sales across 6 countries.
 
 ## Related PivotTableDev docs
 
