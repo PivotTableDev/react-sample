@@ -29,13 +29,9 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '24'
-          registry-url: 'https://registry.npmjs.org'
-          scope: '@pivottabledev'
 
       - name: Install dependencies
         working-directory: ${{ matrix.app }}
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_READ_TOKEN }}
         run: npm i --no-audit --no-fund
 
       - name: Build
